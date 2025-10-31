@@ -1,0 +1,43 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data / outputs
+detecao_veiculos.csv
+*.csv
+
+# Model files (pesados)
+yolov8n.pt
+*.pt
+*.pth
+
+# Logs
+*.log
+
+# System files
+*.sqlite3
+
+# Misc
+.env
